@@ -3,7 +3,7 @@
 // Jana hash anda sendiri dalam Amali 2
 return [
     'ali@example.com' => [
-        'name' => 'Ali bin Abu',
+        'name' => '<b>Ali</b>',
         'hash' => '$2y$10$MqNZDtAeMoLoMyG2xbQ4weHkFcb5l98GG/joPlGo/uSYu5WWjyIbG',
     ],
 ];
